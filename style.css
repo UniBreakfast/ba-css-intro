@@ -1,0 +1,31 @@
+body {
+  background: cornsilk;
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#input.firstname:focus {
+  font-weight: bold;
+}
+
+[style] {
+  text-decoration: line-through;
+}
+
+input {
+  font-family: inherit;
+  font-weight: normal !important;
+}
+
+/*
+! Селекторы
+
+* по тегам (элементам)   "1"
+* по классам             "10"
+* по идентификаторам     "100"
+* по псевдоклассу        "10"
+* по псевдоэлементам     "1"
+* по атрибутам           "1"
+* *
+
+*/
